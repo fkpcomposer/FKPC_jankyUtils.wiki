@@ -35,11 +35,11 @@ A command field tells Waves what command to execute according to its first chara
     * 2 = Sawtooth wave
     * 3 = Sine wave
     * 4 = Noise
+    * Also, if character 2 is "S", you can set the slide effect to on (1) or off (0)
 * Character 3 tells what volume effect to apply
     * 0 = None
     * 1 = Slight fade-out
     * 2 = Fade-out
     * 3 = Slight fade-in
     * 4 = Fade-in
-* Also, if character 2 is "S", you can set the slide effect to on (1) or off (0)
-### 
+### @ = Repeat
