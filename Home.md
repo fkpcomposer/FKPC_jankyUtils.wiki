@@ -1,1 +1,1 @@
-Welcome to the FKmicrotools wiki!
+Welcome to the FKmicrotools wiki! This a guide on how to use the extensions I made for the micro:bit.
