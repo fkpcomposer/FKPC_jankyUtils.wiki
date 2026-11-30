@@ -1,1 +1,0 @@
-I made some Javascript extensions for the micro:bit!
