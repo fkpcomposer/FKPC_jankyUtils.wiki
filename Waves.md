@@ -1,3 +1,5 @@
+REMEMBER ME TO FINISH THIS WIKI!!
+
 # About
 Waves is an extension that lets the user write and play music. Unlike default blocks and commands, Waves is much more complex and allows for way more freedom without having to write any code.
 
@@ -43,3 +45,7 @@ A command field tells Waves what command to execute according to its first chara
     * 3 = Slight fade-in
     * 4 = Fade-in
 ### @ = Repeat
+The following two characters decide how many times the loop will happen, so if I write `@05` the section will:
+1. Repeat `05` times
+2. Remember this field as the **starting point** of the looping section
+To define the end of the looping section, write `@..`. When the two dots are read, the song reader goes back to the **starting point**.
