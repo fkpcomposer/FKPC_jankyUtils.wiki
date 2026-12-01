@@ -1,4 +1,4 @@
-* [[Home]]
+[[Home]]
 ***
 **micro:bit extensions**
 [[Filters]]
