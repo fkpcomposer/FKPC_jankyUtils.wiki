@@ -1,8 +1,5 @@
 [[Home]]
 ***
-**micro:bit extensions**
-[[Filters]]
-[[Waves]]
+**micro:bit extensions**<br/>[[Filters]]<br/>[[Waves]]
 ***
-**Scratch**
-[[MoveNet on Scratch]]
+**Scratch**<br/>[[MoveNet on Scratch]]
