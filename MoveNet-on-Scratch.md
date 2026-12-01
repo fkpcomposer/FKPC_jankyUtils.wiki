@@ -8,7 +8,7 @@ Note that everything in this extension might be a bit rough around the edges. I'
 Let's get to what matters now!
 
 # Blocks
-## Get output from wecam
+## Get output from webcam
 This block sends whatever is on the webcam to MoveNet. **Running this block for the first time causes a lot of lag, so make sure to run it in a loading screen or something like that!** After the first time, though, it works flawlessly and without any lag on moderately modern devices.
 
 ![](https://github.com/fkpcomposer/FKPC_jankyUtils/blob/0d9941ece6601bd5b02fc93fabbaa67e92dd1a48/wiki_imgs/movenet_outputFromCam.png)
