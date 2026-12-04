@@ -13,7 +13,7 @@ This block sends whatever is on the webcam to MoveNet. **Running this block for 
 
 ![](https://github.com/fkpcomposer/FKPC_jankyUtils/blob/0d9941ece6601bd5b02fc93fabbaa67e92dd1a48/wiki_imgs/movenet_outputFromCam.png)
 ## Get [data] of [limb]
-This block outputs either the x, y or confidence value for a specific part of the body. Note that the X and Y values will return small decimal numbers from 0 to 1, so you'll need to do some simple math to accurately display the coordinates on the stage. The confidence value represents how confident the AI is about if it got the limb right or not.
+This block outputs either the x, y or confidence value for a specific part of the body. The confidence value represents how confident the AI is about if it got the limb right or not.
 
 Note that if the confidence value for the chosen limb is below the minimum confidence allowed, the value isn't shown. To set the minimum confidence to a desired value, use the "set minimum confidence to" block.
 
