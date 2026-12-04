@@ -1,4 +1,4 @@
-[MoveNet on Scratch](https://github.com/fkpcomposer/FKPC_jankyUtils/blob/main/movenet-on-scratch.js) will always be subject to updates.
+MoveNet on Scratch will always be subject to updates. Get the source code [here](https://github.com/fkpcomposer/FKPC_jankyUtils/blob/main/movenet-on-scratch.js).
 
 # Introduction
 MNoS is a Scratch extension that allows users to use [MoveNet](https://www.tensorflow.org/hub/tutorials/movenet), an extremely fast AI that detects 17 keypoints in a human body. **Note that this isn't generative AI** — so it serves as a tool rather than a potential replacement of human art and ingenuinity — and it runs on your own device — so **it doesn't require gigantic data centers**.
